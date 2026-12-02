@@ -239,7 +239,7 @@ void CHyprpicker::outputColor() {
     }
 
     if (m_bNotify)
-        NNotify::send(hexColor, formattedColor);
+        NNotify::send(m_bFancyOutput ? hexColor : "", formattedColor);
 
     finish();
 }
